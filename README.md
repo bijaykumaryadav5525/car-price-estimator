@@ -4,7 +4,7 @@ A local Ford used-car price estimator built from the `ford.csv` dataset.
 It trains the notebook's one-hot-encoded linear regression model when the
 server starts and serves a browser interface for price estimates.
 
-## App preview
+## GUI preview
 
 ![FordPrice estimator showing a sample price estimate](screenshots/fordprice_gui.png)
 
